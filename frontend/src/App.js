@@ -1,4 +1,4 @@
-import React, { useEffect, useState } from "react";
+import React, { useEffect, useState, useCallback } from "react";
 import axios from "axios";
 
 function App() {
@@ -11,16 +11,16 @@ function App() {
     search: ""
   });
 
-  const loadFilteredItems = async () => {
+  const loadFilteredItems = useCallback(async () => {
     const res = await axios.get("https://quickfind-backend.onrender.com/products", {
-      params: filters
+      params: {}
     });
     setItemsData(res.data);
-  };
+  }, []);
 
   useEffect(() => {
     loadFilteredItems();
-  }, []);
+  }, [loadFilteredItems]);
 
   const cheapest =
     itemsData.length > 0
