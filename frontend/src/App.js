@@ -13,7 +13,7 @@ function App() {
 
   const loadFilteredItems = useCallback(async () => {
     const res = await axios.get("https://quickfind-backend.onrender.com/products", {
-      params: {}
+      params: filters
     });
     setItemsData(res.data);
   }, []);
