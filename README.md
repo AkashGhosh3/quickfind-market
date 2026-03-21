@@ -1,7 +1,7 @@
 Deployment link:
 Vercel : https://quickfind-market-9er3-cpv1joe0h-akashghosh3s-projects.vercel.app
 Render: https://quickfind-backend.onrender.com/products
-Due to server going down in EU West on Railway DB, I am not unable to add data on the Railway DB that's whay it is not showing data on the cloud but it is running properly on the local system
+
 #  QuickFind Market – Full Stack Project Documentation
 
 ## \ Project Overview
